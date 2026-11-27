@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Campus Mayor Connect · Ficha de catálogo</title>
+
+<style>
+  /* Layout: columna única de 68ch; cabecera de identificación, bloques de datos,
+     tabla de líneas y notas de alcance. Registro técnico, no folleto. */
+  :root {
+    --bg: #f6f5f2;
+    --surface: #ffffff;
+    --fg: #16181c;
+    --muted: #5c6472;
+    --line: #d9d7d0;
+    --accent: #2b4a8b;
+    --warn-bg: #f4efe4;
+    --warn-line: #c9a227;
+    --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #101316; --surface: #171b20; --fg: #e9eaec; --muted: #9aa3b0;
+      --line: #2a3038; --accent: #8fb0f0; --warn-bg: #241f12; --warn-line: #b08a1f;
+      color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #101316; --surface: #171b20; --fg: #e9eaec; --muted: #9aa3b0;
+    --line: #2a3038; --accent: #8fb0f0; --warn-bg: #241f12; --warn-line: #b08a1f;
+    color-scheme: dark;
+  }
+  body {
+    background: var(--bg); color: var(--fg); font-family: var(--sans);
+    font-size: 16px; line-height: 1.6; margin: 0;
+  }
+  .wrap {
+    max-width: 72ch; margin: 0 auto; padding-block: 2.5rem 4rem;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+  }
+  .eyebrow {
+    font-family: var(--mono); font-size: .72rem; letter-spacing: .14em;
+    text-transform: uppercase; color: var(--muted); margin: 0 0 .5rem;
+  }
+  h1 { font-size: clamp(1.7rem, 5vw, 2.3rem); line-height: 1.15; margin: 0 0 .4rem; text-wrap: balance; }
+  .lede { color: var(--muted); margin: 0 0 2rem; font-size: 1.05rem; }
+  h2 {
+    font-size: 1.05rem; letter-spacing: .02em; margin: 2.5rem 0 .9rem;
+    padding-bottom: .4rem; border-bottom: 2px solid var(--accent); text-wrap: balance;
+  }
+  h3 { font-size: .95rem; margin: 1.5rem 0 .4rem; }
+  dl.id { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: .1rem 1rem; margin: 0; }
+  dl.id dt { font-family: var(--mono); font-size: .78rem; color: var(--muted); padding: .45rem 0; border-bottom: 1px solid var(--line); }
+  dl.id dd { margin: 0; padding: .45rem 0; border-bottom: 1px solid var(--line); min-width: 0; }
+  @media (max-width: 460px) { dl.id { grid-template-columns: 1fr; } dl.id dt { border-bottom: 0; padding-bottom: 0; } }
+  .tablewrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; font-size: .9rem; }
+  th, td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { font-family: var(--mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+  tr:last-child td { border-bottom: 0; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  code { font-family: var(--mono); font-size: .85em; }
+  ul { padding-left: 1.1rem; margin: .5rem 0; }
+  li { margin: .3rem 0; }
+  .nota {
+    background: var(--warn-bg); border-left: 3px solid var(--warn-line);
+    padding: .9rem 1rem; margin: 1.2rem 0; font-size: .92rem; border-radius: 0 4px 4px 0;
+  }
+  footer { margin-top: 3rem; padding-top: 1.2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .85rem; }
+</style>
+</head>
+<body>
+
+
+<div class="wrap">
+  <p class="eyebrow">Ficha técnica del producto</p>
+  <h1>Campus Mayor Connect</h1>
+  <p class="lede">Centro virtual de atención al estudiante para instituciones de educación superior: un solo lugar para preguntar, radicar y agendar.</p>
+
+  <h2>Identificación</h2>
+  <dl class="id">
+    <dt>Nombre comercial</dt><dd>Campus Mayor Connect</dd>
+    <dt>Fabricante</dt><dd>Babel Services S.A.S.</dd>
+    <dt>NIT del fabricante</dt><dd>901.504.896-4</dd>
+    <dt>Modalidad</dt><dd>Software como servicio a todo costo, un despliegue por entidad</dd>
+    <dt>Proceso</dt><dd>CCENEG-075-02-2024 · Ventana 3 · 2026</dd>
+    <dt>Actualización de la ficha</dt><dd>27 de noviembre de 2026</dd>
+  </dl>
+
+  <h2>Qué hace</h2>
+  <p>Reúne en un portal lo que hoy está repartido entre correos, llamadas y ventanillas. El estudiante pregunta y recibe respuesta con la fuente citada, radica una petición y la consulta sin iniciar sesión, agenda una cita de bienestar y recibe el recordatorio. La institución gestiona todo desde un panel con trazabilidad.</p>
+  <ul>
+    <li><strong>Asistente virtual</strong> que responde solo desde el corpus institucional y cita el documento; si no hay fuente, lo dice.</li>
+    <li><strong>PQRSFD con los términos de la Ley 1755 de 2015</strong>: radicado, reloj en días hábiles con festivos de Colombia, ampliación, requerimiento y traslado por competencia.</li>
+    <li>Consulta del estado del radicado <strong>sin credenciales</strong>.</li>
+    <li>Agendamiento de citas con recordatorio y control de cupo.</li>
+    <li>Panel de gestión con roles, segundo factor y bitácora de auditoría.</li>
+    <li>Widget para insertar la atención en el portal institucional.</li>
+    <li>Portal instalable en el celular, sin pasar por una tienda de aplicaciones.</li>
+  </ul>
+
+  <h2>Línea ofertada</h2>
+  <div class="tablewrap">
+    <table>
+      <thead>
+        <tr><th>Código</th><th>Línea</th><th>Unidad</th><th class="num">Precio anual (COP, sin IVA)</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>BS-CMC-SA-100</code></td><td>Centro virtual de atención al estudiante</td><td>Suscripción anual por entidad</td><td class="num">195.000.000</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="font-size:.88rem;color:var(--muted);margin-top:.6rem;">Sin desarrollos a la medida. Los servicios de instalación, configuración, soporte, migración y capacitación se contratan por los códigos de servicios complementarios del instrumento.</p>
+
+  <h2>Detalles de operación</h2>
+  <h3>Qué incluye el servicio a todo costo</h3>
+  <ul>
+    <li>Infraestructura en la nube y licenciamiento de la plataforma.</li>
+    <li>Consumo de inteligencia artificial del asistente.</li>
+    <li>Soporte y mantenimiento durante la vigencia.</li>
+    <li>Capacitación a las cuatro audiencias: estudiantes, gestores, administradores y dirección.</li>
+    <li>Panel de gestión y widget para el portal.</li>
+  </ul>
+  <h3>Qué aporta la entidad</h3>
+  <ul>
+    <li>El corpus institucional: reglamentos, procedimientos y respuestas oficiales, con un responsable que los valide.</li>
+    <li>Subdominio propio y su registro DNS, si se quiere dirección institucional.</li>
+    <li>Correo saliente institucional, para que las notificaciones salgan a nombre de la entidad.</li>
+    <li>El grupo que atiende la mesa de ayuda dentro de la plataforma.</li>
+  </ul>
+  <h3>Qué no incluye</h3>
+  <p>Integraciones con sistemas de terceros: sistema académico, gestor documental, inicio de sesión único, canal telefónico y WhatsApp entrante. Se valoran por separado.</p>
+
+  <h2>Marco normativo que atiende</h2>
+  <ul>
+    <li>Ley 1755 de 2015, en el cómputo y el control de los términos de las peticiones.</li>
+    <li>Ley 1581 de 2012, en el tratamiento de los datos de los estudiantes.</li>
+    <li>Ley 1712 de 2014 y Resolución MinTIC 1519 de 2020, en publicación y accesibilidad.</li>
+  </ul>
+
+  <h2>Límites del producto</h2>
+  <div class="nota">
+    <p style="margin:.2rem 0;"><strong>Sin cifras comprometidas de disponibilidad.</strong> El monitoreo externo está definido pero no activo, de modo que no existe histórico que respalde un porcentaje.</p>
+    <p style="margin:.6rem 0 .2rem;"><strong>Sin compromiso de usuarios concurrentes.</strong> Las mediciones de capacidad se hicieron en laboratorio, no sobre el despliegue en nube.</p>
+    <p style="margin:.6rem 0 .2rem;"><strong>Accesibilidad verificada por autoevaluación técnica automatizada</strong>, no por certificación ni por auditoría externa.</p>
+    <p style="margin:.6rem 0 .2rem;">Sin prueba de intrusión de un tercero independiente.</p>
+  </div>
+
+  <h2>Estado</h2>
+  <p>Desplegado y operando para la Universidad Colegio Mayor de Cundinamarca. La primera fase se radicó el 17 de noviembre de 2026.</p>
+
+  <footer>
+    <p>Babel Services S.A.S. · NIT 901.504.896-4 · Bogotá, Colombia<br>
+    Contacto: gerencia@babelservices.com.co · 3012802258</p>
+    <p>Ficha publicada para el proceso CCENEG-075-02-2024, Ventana 3 de 2026. Los precios son valores techo sin IVA, en pesos colombianos.</p>
+  </footer>
+</div>
+
+</body>
+</html>
